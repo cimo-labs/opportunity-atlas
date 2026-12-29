@@ -3,7 +3,7 @@
 Agent-executable methodology for turning raw user event logs + an LLM judge into a
 prioritized, audited opportunity map: segment × intervention hypotheses ranked for a
 product team, with every claim gated by an audit. Built and validated by Eddie
-Landesberg (cimolabs.com) across 6 experimental rounds on public data (~$45 total LLM
+Landesberg (eddielandesberg.com) across 6 experimental rounds on public data (~$45 total LLM
 spend); this package is the self-contained version for use on a new dataset.
 
 ## What's in the box
@@ -58,4 +58,4 @@ spend); this package is the self-contained version for use on a new dataset.
 Method: "belief cartography" — elicit LLM judge beliefs over user-journey space, embed,
 smooth, density-weight, cluster, explain via audited contrastive exemplars, settle with
 experiments. Canonical copy and validation history live in the author's research repo;
-this package is a snapshot. Contact: edward.landesberg@gmail.com / cimolabs.com.
+this package is a snapshot. Contact: edward.landesberg@gmail.com / eddielandesberg.com.
